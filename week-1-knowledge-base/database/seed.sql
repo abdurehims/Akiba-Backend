@@ -1,69 +1,13 @@
 --for users table
 INSERT INTO
-    users
-values
-    (
-        Default,
-        'abdurehim@gmail.com',
-        '45@+as*4dw',
-        TRUE,
-        Default
-    );
-
-INSERT INTO
-    users
-values
-    (
-        Default,
-        'abdurehim2@gmail.com',
-        '56@+as*%6dsw',
-        TRUE,
-        Default
-    );
-
-INSERT INTO
-    users
-values
-    (
-        Default,
-        'abdurehim3@gmail.com',
-        '234§@+as*swe=',
-        FALSE,
-        Default
-    );
-
-INSERT INTO
-    users
-values
-    (
-        Default,
-        'abdurehim4@gmail.com',
-        '%6@+as*34d',
-        FALSE,
-        Default
-    );
-
-INSERT INTO
-    users
-values
-    (
-        Default,
-        'abdurehim5@gmail.com',
-        '()@+as%dw',
-        TRUE,
-        Default
-    );
-
-INSERT INTO
-    users
-values
-    (
-        Default,
-        'abdurehim6@gmail.com',
-        '%&!sddf@+as*2w',
-        TRUE,
-        Default
-    ) ON CONFLICT (email) DO NOTHING;
+    users (email, password_hash, is_active)
+VALUES
+    ('abdurehim@gmail.com', '45@+as*4dw', TRUE),
+    ('abdurehim2@gmail.com', '56@+as*%6dsw', TRUE),
+    ('abdurehim3@gmail.com', '234§@+as*swe=', FALSE),
+    ('abdurehim4@gmail.com', '%6@+as*34d', FALSE),
+    ('abdurehim5@gmail.com', '()@+as%dw', TRUE),
+    ('abdurehim6@gmail.com', '%&!sddf@+as*2w', TRUE) ON CONFLICT (email) DO NOTHING;
 
 --for categories
 INSERT INTO
@@ -94,7 +38,8 @@ values
     ('jwt'),
     ('pytest'),
     ('testing'),
-    ('migrations') ON CONFLICT (name) DO NOTHING;
+    ('migrations'),
+    ('architecture') ON CONFLICT (name) DO NOTHING;
 
 --documents
 INSERT INTO
