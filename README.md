@@ -20,3 +20,26 @@ Akiba_phase2/week-1-knowledge-base/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+```
+
+## Week 2: Knowledge Base API
+
+```text
+kb_api/
+├── manage.py
+├── config/
+│   ├── settings.py
+│   ├── urls.py
+│   └── ...
+├── documents/
+│   ├── models.py
+│   ├── views.py
+│   ├── admin.py
+│   ├── urls.py
+│   └── migrations/
+├── templates/
+├── static/
+├── .env
+├── .gitignore
+└── requirements.txt
+```
